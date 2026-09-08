@@ -1,0 +1,130 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-gold-glow: var(--gold-glow);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --font-display: "Onest", system-ui, sans-serif;
+  --font-sans: "Onest", system-ui, sans-serif;
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: oklch(0.05 0.005 25);
+  --foreground: oklch(0.99 0.003 20);
+  --surface: oklch(0.11 0.005 25);
+  --surface-2: oklch(0.16 0.005 25);
+  --card: oklch(0.11 0.005 25);
+  --card-foreground: oklch(0.99 0.003 20);
+  --popover: oklch(0.11 0.005 25);
+  --popover-foreground: oklch(0.99 0.003 20);
+  --primary: oklch(0.68 0.22 40);
+  --primary-foreground: oklch(0.05 0.005 25);
+  --gold: oklch(0.68 0.22 40);
+  --gold-soft: oklch(0.76 0.19 45);
+  --gold-glow: oklch(0.86 0.14 50);
+  --secondary: oklch(0.16 0.005 25);
+  --secondary-foreground: oklch(0.99 0.003 20);
+  --muted: oklch(0.16 0.005 25);
+  --muted-foreground: oklch(0.68 0.005 25);
+  --accent: oklch(0.68 0.22 40);
+  --accent-foreground: oklch(0.05 0.005 25);
+  --destructive: oklch(0.65 0.22 25);
+  --destructive-foreground: oklch(0.99 0.003 20);
+  --border: oklch(1 0 0 / 8%);
+  --input: oklch(1 0 0 / 12%);
+  --ring: oklch(0.68 0.22 40);
+}
+
+.dark {
+  --background: oklch(0.05 0.005 25);
+  --foreground: oklch(0.99 0.003 20);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html, body {
+    background-color: #0d0101;
+    color: #fffafa;
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+    font-weight: 700;
+  }
+
+  h1 { line-height: 0.95; }
+  ::selection { background: #ff5d00; color: #fffafa; }
+}
+
+@utility text-gradient {
+  background: linear-gradient(135deg, #ffb089 0%, #ff5d00 55%, #ff7a2b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+@utility glow-gold {
+  box-shadow: 0 0 24px -8px rgba(255, 93, 0, 0.28);
+}
+
+@utility grid-bg {
+  background-image:
+    linear-gradient(rgba(255,250,250,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,250,250,0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 35s linear infinite;
+}
+
+.pause-on-hover:hover .animate-marquee {
+  animation-play-state: paused;
+}
