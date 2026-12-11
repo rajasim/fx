@@ -694,7 +694,7 @@ function Services() {
           </div>
           <h2 className="mt-4 max-w-3xl text-5xl font-bold leading-[1] tracking-tight text-[#fffafa] md:text-7xl">
             Our <span className="italic">Services</span>. <br />
-            <span className="text-[#fffafa]/40">One cinematic standard.</span>
+            <span className="text-[#fffafa]/40">One creative standard.</span>
           </h2>
         </Rise>
 
@@ -881,12 +881,12 @@ export function Clients() {
         >
           {[...clientLogos, ...clientLogos].map((c, i) => (
             <div key={i} className="mx-12 flex shrink-0 items-center">
-              <img
-                src={c.logo} 
-                alt={`${c.name} logo`}
-                loading="lazy"
-                className="h-12 w-auto object-contain opacity-40 grayscale transition duration-500 hover:opacity-100 hover:grayscale-0 md:h-16"
-              />
+             <img
+  src={c.logo}
+  alt={`${c.name} logo`}
+  loading="lazy"
+  className="h-12 w-auto object-contain opacity-90 transition duration-500 hover:scale-105 hover:opacity-100 md:h-16"
+/>
             </div>
           ))}
         </motion.div>
@@ -943,7 +943,7 @@ function Approach() {
           </Rise>
           <Rise delay={0.1}>
             <p className="max-w-md text-sm leading-relaxed text-[#fffafa]/55 md:text-base">
-              Four calibrated stages that turn abstract briefs into cinema you can measure.
+              Four calibrated stages that turn abstract briefs into creation you can measure.
               No fluff, no wasted frames.
             </p>
           </Rise>
@@ -989,7 +989,7 @@ const quotes = [
     r: "CMO, Nocturne Studios",
   },
   {
-    q: "Working with them is like watching a director's cut of your own vision. Precise, cinematic, alive.",
+    q: "Working with them is like watching a director's cut of your own vision. Precise,  alive.",
     n: "Marcus Reed",
     r: "Founder, Aperture Lab",
   },
@@ -1100,7 +1100,7 @@ function BigCTA() {
         </Rise>
         <div className="mt-8">
           <RevealHeadline
-            text="LET'S MAKE"
+            text="LET'S CONNECT."
             className="text-[16vw] font-extrabold leading-[0.9] tracking-[-0.05em] text-[#fffafa] md:text-[12rem]"
           />
           <div className="relative inline-block">
@@ -1120,7 +1120,7 @@ function BigCTA() {
                   color: "transparent",
                 }}
               >
-                CINEMA.
+                
               </span>
             </span>
           </div>

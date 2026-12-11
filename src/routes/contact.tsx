@@ -14,7 +14,7 @@ export default function ContactPage() {
     {
       name: "description",
       content:
-        "Tell us about your project. Cinematic film, motion, animation, web — we'll help you scope, plan, and ship it.",
+        "Tell us about your project.  film, motion, animation, web — we'll help you scope, plan, and ship it.",
     },
     { property: "og:title", content: "Contact — FX Media" },
     {

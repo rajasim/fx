@@ -43,7 +43,7 @@ export default function AboutPage() {
         eyebrow="About FX Media"
         title="A studio for brands"
         highlight="that refuse to blend in."
-        description="We're a multidisciplinary team of directors, designers, animators, and engineers — building cinematic work since 2012."
+        description="We're a multidisciplinary team of directors, designers, animators, and engineers — building productivity work since 2012."
       />
 
       <section className="mx-auto max-w-7xl px-6 pb-24 lg:px-10">
